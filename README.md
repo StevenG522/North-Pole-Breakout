@@ -56,3 +56,7 @@ Testing
 
 To run the tests, the command "mvn clean test" can be run using the terminal.
 The game can also be tested manually by playing the game.
+
+<img width="1920" height="1080" alt="Screenshot (273)" src="https://github.com/user-attachments/assets/8e839969-d540-4a99-a046-98725d49bfcd" />
+
+<img width="1920" height="1080" alt="Screenshot (274)" src="https://github.com/user-attachments/assets/0cf3c6ec-c172-4e7f-9f23-99eda65ded5d" />
