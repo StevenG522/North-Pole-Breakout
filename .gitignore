@@ -1,0 +1,47 @@
+# Ignore all compiled Java class files
+*.class
+
+# Package Files #
+*.jar
+*.war
+*.ear
+
+# Log Files #
+*.log
+
+# IntelliJ project files
+.idea/
+*.iml
+*.iws
+out/
+
+# Maven project files
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Gradle project files
+.gradle/
+build/
+
+# Mac OS X files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows thumbnail cache files
+Thumbs.db
+
+# Temporary files
+*.temp
+*.tmp
+
+# Backup files
+*.bak
+*.swp
+
+# Exclude PDF and image files from the build
+*.pdf
