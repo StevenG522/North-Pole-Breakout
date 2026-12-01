@@ -14,6 +14,7 @@
 *.iml
 *.iws
 out/
+.vscode
 
 # Maven project files
 target/
